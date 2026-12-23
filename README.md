@@ -164,12 +164,12 @@ Multilingual Turkey tour-booking platform — customizable multi-city packages, 
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#49](https://github.com/maruftak/reconsentry/pull/49) in [maruftak/reconsentry](https://github.com/maruftak/reconsentry)
-2. 💪 Opened PR [#49](https://github.com/maruftak/reconsentry/pull/49) in [maruftak/reconsentry](https://github.com/maruftak/reconsentry)
-3. 🎉 Merged PR [#48](https://github.com/maruftak/reconsentry/pull/48) in [maruftak/reconsentry](https://github.com/maruftak/reconsentry)
-4. 💪 Opened PR [#48](https://github.com/maruftak/reconsentry/pull/48) in [maruftak/reconsentry](https://github.com/maruftak/reconsentry)
-5. 💪 Opened PR [#47](https://github.com/maruftak/reconsentry/pull/47) in [maruftak/reconsentry](https://github.com/maruftak/reconsentry)
-6. 🎉 Merged PR [#46](https://github.com/maruftak/reconsentry/pull/46) in [maruftak/reconsentry](https://github.com/maruftak/reconsentry)
+1. ❗ Opened issue [#4](https://github.com/maruftak/picolosseum/issues/4) in [maruftak/picolosseum](https://github.com/maruftak/picolosseum)
+2. ❗ Opened issue [#3](https://github.com/maruftak/picolosseum/issues/3) in [maruftak/picolosseum](https://github.com/maruftak/picolosseum)
+3. ℹ️ Labeled issue [#4](https://github.com/maruftak/picolosseum/issues/4) in [maruftak/picolosseum](https://github.com/maruftak/picolosseum)
+4. ℹ️ Labeled issue [#4](https://github.com/maruftak/picolosseum/issues/4) in [maruftak/picolosseum](https://github.com/maruftak/picolosseum)
+5. ℹ️ Labeled issue [#3](https://github.com/maruftak/picolosseum/issues/3) in [maruftak/picolosseum](https://github.com/maruftak/picolosseum)
+6. ℹ️ Labeled issue [#3](https://github.com/maruftak/picolosseum/issues/3) in [maruftak/picolosseum](https://github.com/maruftak/picolosseum)
 <!--END_SECTION:activity-->
 
 <br/>
