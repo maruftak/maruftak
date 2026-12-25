@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 200" role="img" aria-label="Picket">
+<style>.run{stroke-dasharray:180 1060;animation:run 4s linear infinite}@keyframes run{to{stroke-dashoffset:-1240}}.dot{animation:b 1.6s ease-in-out infinite}@keyframes b{50%{opacity:.25}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="3" y="3" width="434" height="194" rx="16" fill="#0a1120" stroke="#22304a" stroke-width="2"/>
+<rect class="run" x="3" y="3" width="434" height="194" rx="16" fill="none" stroke="#ff4fd8" stroke-width="3"/>
+<text x="28" y="60" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="30" font-weight="800" fill="#fff">Picket</text><text x="28" y="112" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="21" fill="#c4d3e6">A pentest drop box that refuses</text><text x="28" y="142" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="21" fill="#c4d3e6">to step outside its scope</text>
+<circle class="dot" cx="34" cy="170" r="6" fill="#ff4fd8"/><text x="50" y="176" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="17" fill="#ff4fd8">Python</text></svg>

@@ -1,19 +1,18 @@
-![Md Al Maruf Mia](assets/terminal.svg)
+<img src="assets/hero.svg" width="100%" alt="Md Al Maruf Mia, penetration testing and security operations">
 
-**London** · [LinkedIn](https://www.linkedin.com/in/miam1/) · [Portfolio](https://miam1.vercel.app/) · [Email](mailto:maruftak007@gmail.com)
+<p align="center"><a href="https://www.linkedin.com/in/miam1/">LinkedIn</a> · <a href="https://miam1.vercel.app/">Portfolio</a> · <a href="mailto:maruftak007@gmail.com">Email</a></p>
 
-I’m looking for a junior role in **penetration testing** or **security operations**. I graduated with First Class Honours in Cyber Security from the University of Roehampton, where I now help students write secure code.
+I break web applications so they can be fixed, then explain what happened in words people understand. I graduated with First Class Honours in Cyber Security from the University of Roehampton, where I now help students write secure code. I am looking for a junior role in **penetration testing** or **security operations**.
 
-## Selected projects
+## Missions
 
-**[ReconSentry](https://github.com/maruftak/reconsentry)** · Go · [Sample report](https://maruftak.github.io/reconsentry/sample-report.html)<br>
-Compares snapshots of authorised domains to flag new hosts and DNS changes.
+<p align="center">
+<a href="https://github.com/maruftak/reconsentry"><img src="assets/reconsentry.svg" width="49%" alt="ReconSentry: attack surface monitor in Go"></a>
+<a href="https://github.com/maruftak/picket"><img src="assets/picket.svg" width="49%" alt="Picket: scope locked pentest drop box"></a>
+<a href="https://github.com/maruftak/sitewarden"><img src="assets/sitewarden.svg" width="49%" alt="SiteWarden: website security monitoring"></a>
+<a href="https://github.com/maruftak/HoneyPot-FYP"><img src="assets/honeypot.svg" width="49%" alt="Camera honeypot: final year project"></a>
+</p>
 
-**[Picket](https://github.com/maruftak/picket)** · Python<br>
-Stops the whole test if one target is outside scope and logs each action in a hash chain.
+## Loadout
 
-**[SiteWarden](https://github.com/maruftak/sitewarden)** · TypeScript · [Local demo](https://github.com/maruftak/sitewarden#see-it-running)<br>
-Groups events into incidents and flags successful logins after repeated failures.
-
-**[Camera honeypot](https://github.com/maruftak/HoneyPot-FYP)** · Python<br>
-For my final year project, I built a decoy IP camera that records SSH and Telnet commands.
+`Burp Suite` `Nmap` `nuclei` `Metasploit` `Wireshark` `Python` `Go` `TypeScript` `Bash` `Graylog` `Wazuh` `Docker` `AWS`
