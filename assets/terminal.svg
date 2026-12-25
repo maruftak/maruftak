@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="144" viewBox="0 0 880 144" role="img" aria-labelledby="name">
+  <title id="name">Md Al Maruf Mia</title>
+  <defs>
+    <linearGradient id="ink" x2="1" y2="0.2">
+      <stop stop-color="#0c1624"/>
+      <stop offset="1" stop-color="#102c3a"/>
+    </linearGradient>
+    <linearGradient id="fade">
+      <stop stop-color="white" stop-opacity="0"/>
+      <stop offset=".45" stop-color="white"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1=".4" y1=".15" x2=".9" y2=".9">
+      <stop stop-color="#62edd0" stop-opacity="0"/>
+      <stop offset="1" stop-color="#62edd0" stop-opacity=".23"/>
+    </linearGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="1" fill="#81c7ce" opacity=".28"/>
+    </pattern>
+    <mask id="edge">
+      <rect x="400" width="480" height="144" fill="url(#fade)"/>
+    </mask>
+    <clipPath id="screen">
+      <rect width="880" height="144" rx="12"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#screen)">
+    <rect width="880" height="144" fill="url(#ink)"/>
+    <g mask="url(#edge)">
+      <rect x="400" width="480" height="144" fill="url(#dots)"/>
+      <g transform="translate(696 88)">
+        <g fill="none" stroke="#73c6cb" stroke-opacity=".24">
+          <circle r="40"/>
+          <circle r="80"/>
+          <circle r="120"/>
+          <circle r="160"/>
+          <circle r="200"/>
+          <path d="M-290 0H220M0-100V80M-90-90L90 90M-90 90L90-90"/>
+        </g>
+        <path d="M0 0L54-151A160 160 0 0 1 149-58Z" fill="url(#sweep)"/>
+        <path d="M0 0L149-58" stroke="#70efd1" stroke-width="1.6"/>
+        <g fill="#7ef1d6">
+          <circle r="4"/>
+          <circle cx="110" cy="-48" r="4"/>
+          <circle cx="-72" cy="-35" r="3.5"/>
+          <circle cx="-112" cy="43" r="2.5"/>
+        </g>
+        <g fill="none" stroke="#7ef1d6">
+          <circle cx="110" cy="-48" r="11" opacity=".6"/>
+          <circle cx="110" cy="-48" r="18" opacity=".2"/>
+          <circle cx="-72" cy="-35" r="9" opacity=".4"/>
+        </g>
+      </g>
+    </g>
+    <text x="34" y="68" fill="#f4f8fc" font-family="system-ui, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="-.5">Md Al Maruf Mia</text>
+    <g font-family="Menlo, Consolas, monospace" font-size="21" font-weight="600">
+      <text x="37" y="109" fill="#78eacc">maruftak</text>
+      <text x="154" y="109" fill="#9db5cc">~</text>
+    </g>
+    <path d="M183 96L190 103L183 110" fill="none" stroke="#78eacc" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="204" y="93" width="10" height="19" rx="1" fill="#d6e3f1"/>
+  </g>
+</svg>
