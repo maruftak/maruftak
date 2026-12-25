@@ -164,11 +164,11 @@ Multilingual Turkey tour-booking platform — customizable multi-city packages, 
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#1](https://github.com/maruftak/picket/issues/1) in [maruftak/picket](https://github.com/maruftak/picket)
-2. ℹ️ Labeled issue [#4](https://github.com/maruftak/picket/issues/4) in [maruftak/picket](https://github.com/maruftak/picket)
+1. 🎉 Merged PR [#6](https://github.com/maruftak/sitewarden/pull/6) in [maruftak/sitewarden](https://github.com/maruftak/sitewarden)
+2. 🔒 Closed issue [#1](https://github.com/maruftak/picket/issues/1) in [maruftak/picket](https://github.com/maruftak/picket)
 3. ℹ️ Labeled issue [#4](https://github.com/maruftak/picket/issues/4) in [maruftak/picket](https://github.com/maruftak/picket)
-4. ❗ Opened issue [#4](https://github.com/maruftak/picket/issues/4) in [maruftak/picket](https://github.com/maruftak/picket)
-5. ℹ️ Labeled issue [#3](https://github.com/maruftak/picket/issues/3) in [maruftak/picket](https://github.com/maruftak/picket)
+4. ℹ️ Labeled issue [#4](https://github.com/maruftak/picket/issues/4) in [maruftak/picket](https://github.com/maruftak/picket)
+5. ❗ Opened issue [#4](https://github.com/maruftak/picket/issues/4) in [maruftak/picket](https://github.com/maruftak/picket)
 6. ℹ️ Labeled issue [#3](https://github.com/maruftak/picket/issues/3) in [maruftak/picket](https://github.com/maruftak/picket)
 <!--END_SECTION:activity-->
 
